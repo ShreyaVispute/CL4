@@ -1,3 +1,4 @@
+// Develop a MapReduce program to calculate the frequency of a given word in a given file.
 import org.apache.hadoop.conf.Configuration;
 import org.apache.hadoop.fs.Path;
 import org.apache.hadoop.io.IntWritable;

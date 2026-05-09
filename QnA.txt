@@ -1,0 +1,278 @@
+BDA 1
+1. How did you configure and set up Hadoop within the Cloudera/Google Cloud BigQuery environment?
+Using Cloudera
+Installed VirtualBox/VMware.
+Downloaded and imported Cloudera QuickStart VM.
+Started Hadoop services such as:
+HDFS
+YARN
+MapReduce
+Configured storage directories and cluster settings.
+Verified setup using Hadoop commands like:
+hdfs dfsadmin -report
+Uploaded sample data into HDFS for testing.
+Using Google Cloud BigQuery
+Created account in Google Cloud.
+Created a new cloud project.
+Enabled BigQuery API.
+Created datasets and tables.
+Uploaded CSV data files.
+Executed SQL queries for analytics using BigQuery console.
+2. What are the key advantages of using Cloudera or Google Cloud BigQuery for hosting Hadoop?
+Advantages of Cloudera
+Easy Hadoop cluster management
+Supports HDFS, Hive, Spark, and YARN
+Good monitoring and administration tools
+Suitable for distributed big data processing
+Provides enterprise security features
+Advantages of Google Cloud BigQuery
+Fully managed and serverless
+High-speed SQL analytics
+Automatic scalability
+No hardware maintenance required
+Easy integration with cloud services
+Cost-effective for large datasets
+3. How did you ensure data integrity and security within this environment?
+
+Data integrity and security were maintained using:
+
+Authentication and access control mechanisms
+User role management and permissions
+Secure data storage in HDFS/cloud storage
+Backup and replication features
+Encryption of sensitive data
+Regular monitoring and logging
+Data validation during upload and processing
+
+In Hadoop, HDFS replication helped prevent data loss by storing multiple copies of data blocks.
+
+4. What are the key features of Databricks Lakehouse Platform that enhance data processing and analytics capabilities?
+
+Databricks Lakehouse Platform provides:
+
+Unified platform for data engineering, analytics, and AI
+Built on Apache Spark for fast processing
+Supports structured and unstructured data
+Collaborative notebooks for teams
+Real-time data processing and streaming
+Machine learning integration
+Scalable cloud-based architecture
+Delta Lake support for reliable data storage
+High-performance SQL analytics
+
+These features improve big data processing speed, scalability, and advanced analytics capabilities.
+
+BDA2
+1. What are the key phases in a MapReduce program?
+
+The main phases in a MapReduce program are:
+
+Input Splitting
+Input file is divided into smaller blocks.
+Mapping Phase
+Mapper reads data and generates key-value pairs.
+
+Example:
+
+(hadoop,1)
+(bigdata,1)
+Shuffling and Sorting
+Groups same keys together.
+Sorts intermediate data before sending to reducer.
+Reducing Phase
+Reducer processes grouped data and generates final output.
+
+Example:
+
+(hadoop,3)
+(bigdata,2)
+Output Phase
+Final result is stored in HDFS.
+2. How do you handle intermediate key-value pairs between the Mapper and Reducer?
+
+Intermediate key-value pairs are automatically handled by the Hadoop framework.
+
+Process:
+
+Mapper generates (key,value) pairs.
+Hadoop performs:
+Partitioning
+Shuffling
+Sorting
+Same keys are grouped together.
+Grouped data is sent to Reducer.
+
+Example:
+
+Mapper Output:
+
+(hadoop,1)
+(hadoop,1)
+(bigdata,1)
+
+After Shuffle & Sort:
+
+(hadoop,[1,1])
+(bigdata,[1])
+
+Reducer Output:
+
+(hadoop,2)
+(bigdata,1)
+3. What challenges might arise when dealing with very large files in MapReduce?
+
+Some common challenges are:
+
+Data Skew
+Uneven distribution of data among reducers.
+One reducer may get overloaded.
+Network Bottleneck
+Large intermediate data transfer during shuffling.
+Increased Processing Time
+Very large datasets require more computation time.
+Fault Tolerance Issues
+Node failures may occur during processing.
+Storage Limitations
+Huge files consume large HDFS storage.
+Memory Management
+Reducers may face memory overflow with large datasets.
+4. Can you explain the concept of shuffling and sorting in MapReduce and its relevance here?
+Shuffling
+
+Shuffling is the process of transferring mapper output to reducers.
+
+Hadoop groups all identical keys together.
+Data is moved across cluster nodes.
+
+Example:
+
+(hadoop,1)
+(hadoop,1)
+(bigdata,1)
+
+becomes
+
+(hadoop,[1,1])
+(bigdata,[1])
+Sorting
+
+After shuffling, Hadoop sorts keys alphabetically before sending to reducers.
+
+Example:
+
+(bigdata,[1])
+(hadoop,[1,1])
+Relevance in Word Count Program
+
+Shuffling and sorting are important because:
+
+They group identical words together.
+Reducer can easily calculate total frequency of each word.
+Ensures efficient parallel processing.
+
+BDA3
+1. How do you handle scenarios where the grading criteria need to be adjusted or updated?
+
+The grading criteria can be updated by modifying the conditional statements used for grade assignment in the reducer or mapper function.
+
+Example:
+
+if average_score >= 90:
+    grade = 'A'
+
+If grading rules change, only the threshold values need to be updated.
+This makes the program flexible and easy to maintain.
+
+2. How do you ensure the correctness and efficiency of the MapReduce program?
+Correctness
+Tested the program with sample input data.
+Verified mapper and reducer outputs.
+Checked whether grades/word counts were calculated accurately.
+Used proper input formatting and validation.
+Efficiency
+Used parallel processing in mapper phase.
+Reduced unnecessary computations.
+Used dictionaries for fast counting and lookup.
+Hadoop distributes processing across multiple nodes, improving performance for large datasets.
+3. What would be the output format of this MapReduce job?
+
+The output is generated in key-value pair format.
+
+For Student Grade Program:
+
+Rahul    A
+Amit     B
+Sneha    C
+
+Where:
+
+Key → Student Name
+Value → Grade
+
+For Word Frequency Program:
+
+hadoop    3
+bigdata   2
+
+Where:
+
+Key → Word
+Value → Frequency Count
+
+The final output is usually stored in HDFS output files such as:
+
+/output/part-00000
+
+BDA4
+1. How do you create a new database in MongoDB?
+
+In MongoDB, a database is created using the use command.
+
+Example:
+
+use studentDB
+
+The database is actually created when data is inserted into it.
+
+Example:
+
+db.student.insertOne({name:"Rahul", age:20})
+2. What are the common data types supported in MongoDB documents?
+
+Common MongoDB data types are:
+
+String
+Integer
+Boolean
+Double
+Array
+Object
+Null
+Date
+ObjectId
+
+Example:
+
+{
+  name: "Rahul",
+  age: 20,
+  marks: 85.5,
+  subjects: ["DBMS", "BDA"],
+  active: true
+}
+3. What does CRUD stand for in the context of databases?
+
+CRUD stands for:
+
+Operation	Meaning
+Create	Insert new data
+Read	Retrieve data
+Update	Modify existing data
+Delete	Remove data
+
+Example in MongoDB:
+
+db.student.insertOne()
+db.student.find()
+db.student.updateOne()
+db.student.deleteOne()

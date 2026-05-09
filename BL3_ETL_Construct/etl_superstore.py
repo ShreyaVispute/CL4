@@ -1,3 +1,5 @@
+#  Perform the Extraction Transformation and Loading (ETL) process to construct the database in the 
+#Sql server / Power BI
 import pandas as pd
 
 # -----------------------------

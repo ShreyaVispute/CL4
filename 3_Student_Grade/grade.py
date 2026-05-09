@@ -1,3 +1,4 @@
+#Develop a MapReduce program to find the grades of students
 #this program runs on terminal
 #this program requires an extra file - grade.txt 
 #open the terminal in the path where this file is stored 

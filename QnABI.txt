@@ -1,0 +1,139 @@
+BI 1
+What is ETL?
+
+ETL stands for Extract, Transform, and Load.
+
+Why is data integration important?
+
+It combines data from multiple sources for better analysis.
+
+What is a target system?
+
+A destination where processed data is stored.
+
+Which Python library is used for Excel import?
+
+pandas
+
+Which libraries are used for database connectivity?
+Database	Library
+SQL Server	pyodbc
+Oracle	cx_Oracle
+
+BI2
+What is ETL?
+
+ETL stands for Extract, Transform, and Load.
+
+What is data visualization?
+
+Representation of data using graphs and charts.
+
+Which library is used for visualization?
+
+matplotlib
+
+Why is transformation important?
+
+It improves data quality by cleaning and formatting data.
+
+What is the advantage of visualization?
+
+It helps in easy analysis and better decision-making.
+
+BI3
+What is ETL?
+ETL stands for Extract, Transform, and Load.
+
+Why is ETL important?
+It helps integrate and clean data for analysis and reporting.
+
+What is Power BI?
+A business intelligence and data visualization tool.
+
+What is SQL Server used for?
+It is used for storing and managing relational databases.
+
+What happens during transformation?
+Data is cleaned, filtered, and formatted properly.
+
+BI4
+What is Pivot Table?
+
+A tool used to summarize and analyze large datasets.
+
+What is Conditional Formatting?
+
+It automatically formats cells based on conditions.
+
+Why are charts used?
+
+Charts help visualize data for better understanding.
+
+What is the use of VLOOKUP?
+
+It searches data vertically in a table.
+
+Example:
+
+=VLOOKUP(101,A2:C10,2,FALSE)
+Difference between filtering and sorting?
+Filtering	Sorting
+Shows selected data	Arranges data order
+Hides unwanted rows	Reorders rows
+
+BI5
+What is classification?
+
+Classification is a supervised learning technique used to predict categorical values.
+
+What is supervised learning?
+
+Learning using labeled training data.
+
+What is Decision Tree?
+
+A tree-based classification algorithm used for prediction and decision-making.
+
+What is accuracy?
+
+Accuracy measures correct predictions made by the model.
+
+Formula:
+
+Accuracy=
+Total Predictions
+Correct Predictions
+	​
+
+
+Difference between classification and regression?
+Classification	Regression
+Predicts categories	Predicts continuous values
+Example: Pass/Fail	Example: Salary prediction
+
+BI6
+What is clustering?
+
+Clustering is the process of grouping similar data points together.
+
+What is unsupervised learning?
+
+Learning without labeled output data.
+
+What is K-Means?
+
+A clustering algorithm that divides data into K clusters.
+
+What is centroid?
+
+The center point of a cluster.
+
+What is the value of K in K-Means?
+
+K=Number of Clusters
+Difference between classification and clustering?
+Classification	Clustering
+Supervised learning	Unsupervised learning
+Uses labeled data	Uses unlabeled data
+Predicts categories	Groups similar data

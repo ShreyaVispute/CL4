@@ -1,3 +1,4 @@
+<!-- Data Analysis and Visualization using Advanced Excel -->
 Below is a **complete, step-by-step procedure** for **Assignment 4: Data Analysis and Visualization using Advanced Excel**, based on the dataset and chart workflow shown in your uploaded document. The file uses a simple electronics-store sales dataset with **Month, TVs, Mobile Phones, Laptops, and Total** and then builds bar, column, line, pie, scatter, and waterfall charts, followed by chart formatting. 
 
 # Assignment 4: Advanced Excel Data Analysis and Visualization
